@@ -1,0 +1,10 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Hola {{nombre}}</h1>
+    <p>Tu informe de {{fecha }} esta listo:</p>
+    {% for item in items %}
+    <li>{{ item.title }}: {{ item.value }}</li>
+    {% endfor %}
+</body>
+</html>
